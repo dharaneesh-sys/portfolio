@@ -37,14 +37,14 @@
     }
   ],
   "personality": [
-    { "label": "Developer", "emoji": "💻" },
-    { "label": "Linux enthusiast", "emoji": "🐧" },
-    { "label": "Neovim fanatic", "emoji": "⌨️" },
-    { "label": "Hyprland tiler", "emoji": "🖥️" },
-    { "label": "Open source believer", "emoji": "🔓" },
-    { "label": "Tea over coffee", "emoji": "🍵" },
-    { "label": "Night owl coder", "emoji": "🦉" },
-    { "label": "Keyboard nerd", "emoji": "🎹" }
+    { "label": "Developer", "icon": "developer" },
+    { "label": "Linux enthusiast", "icon": "linux" },
+    { "label": "Neovim fanatic", "icon": "neovim" },
+    { "label": "Hyprland tiler", "icon": "hyprland" },
+    { "label": "Open source believer", "icon": "opensource" },
+    { "label": "Tea over coffee", "icon": "tea" },
+    { "label": "Night owl coder", "icon": "owl" },
+    { "label": "Keyboard nerd", "icon": "keyboard" }
   ],
   "whatILookFor": [
     {
