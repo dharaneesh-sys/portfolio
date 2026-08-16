@@ -14,9 +14,20 @@ export default function CustomCursor() {
   const mouse   = useRef({ x: -200, y: -200 })
   const ring    = useRef({ x: -200, y: -200 })
   const [flags, setFlags] = useState({ hovering: false, clicking: false })
+  const [enabled, setEnabled] = useState(
+    () => !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  )
 
   useEffect(() => {
-    // Don't show on touch-only devices
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)')
+    const onChange = (e) => setEnabled(!e.matches)
+    mq.addEventListener('change', onChange)
+    return () => mq.removeEventListener('change', onChange)
+  }, [])
+
+  useEffect(() => {
+    // Don't show on touch-only devices or when the user prefers reduced motion
+    if (!enabled) return
     if (window.matchMedia('(hover: none)').matches) return
 
     let raf
@@ -66,9 +77,11 @@ export default function CustomCursor() {
       window.removeEventListener('mouseup',    onUp)
       cancelAnimationFrame(raf)
     }
-  }, [])
+  }, [enabled])
 
   const { hovering, clicking } = flags
+
+  if (!enabled) return null
 
   return (
     <>
