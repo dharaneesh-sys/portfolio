@@ -3354,7 +3354,9 @@ body { overflow-x: hidden; }
 .scroll-progress-bar {
   position: fixed;
   top: 0; left: 0;
-  height: 2px; width: 0;
+  height: 2px; width: 100%;
+  transform: scaleX(0);
+  transform-origin: left;
   background: linear-gradient(90deg, #C03020 0%, #9B2EBF 45%, #3B82F6 100%);
   z-index: 10000;
   pointer-events: none;

@@ -18,7 +18,7 @@ function ScrollProgress() {
     const fn = () => {
       const total = document.body.scrollHeight - window.innerHeight
       const pct   = total > 0 ? (window.scrollY / total) * 100 : 0
-      if (barRef.current) barRef.current.style.width = `${pct}%`
+      if (barRef.current) barRef.current.style.transform = `scaleX(${pct / 100})`
     }
     window.addEventListener('scroll', fn, { passive: true })
     return () => window.removeEventListener('scroll', fn)
