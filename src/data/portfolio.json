@@ -63,58 +63,44 @@
   "projects": [
     {
       "name": "ClutchD",
-      "context": "Full-stack workflow tool",
-      "description": "A full-stack application with backend API, frontend interface, and CLI tool for managing development workflows.",
-      "tags": ["Go", "React", "PostgreSQL"],
+      "context": "On-demand mechanic platform",
+      "description": "On-demand mechanic platform frontend built with Next.js.",
+      "tags": ["Next.js", "JavaScript"],
       "url": "https://github.com/dharaneesh-sys/ClutchD",
       "type": "featured"
     },
     {
       "name": "CityCare",
-      "context": "Civic tech platform",
-      "description": "A civic issue reporting platform that connects citizens with local authorities for faster problem resolution.",
-      "tags": ["Next.js", "TypeScript", "PostgreSQL"],
+      "context": "Civic complaint system",
+      "description": "CityCare – Department Wise Civic Complaint System built with Flask.",
+      "tags": ["Python", "Flask"],
       "url": "https://github.com/dharaneesh-sys/citycare",
       "type": "featured"
     },
     {
       "name": "Maths Problem Solver",
-      "context": "AI-powered education",
-      "description": "An AI-powered mathematics problem solver that handles complex equations with step-by-step explanations.",
-      "tags": ["Python", "Flask", "AI"],
+      "context": "Numerical methods",
+      "description": "A website for solving Runge-Kutta 4th order problems, Newton's divided difference problems, and the Power method.",
+      "tags": ["JavaScript"],
       "url": "https://github.com/dharaneesh-sys/Maths-problem-solver",
       "type": "featured"
     },
     {
       "name": "Hyprland Dots",
       "context": "Desktop configuration",
-      "description": "My personal Hyprland desktop configuration with custom themes, animations, and workflow optimizations.",
-      "tags": ["Linux", "Hyprland", "Lua", "CSS"],
+      "description": "My Hyprland configuration and dotfiles.",
+      "tags": ["Linux", "Hyprland"],
       "url": "https://github.com/dharaneesh-sys/hyprland-dots",
       "type": "featured"
     }
   ],
   "otherWork": [
     {
-      "name": "Neovim Config",
-      "context": "Editor setup",
-      "description": "My battle-tested Neovim configuration — a curated IDE experience built entirely in Lua.",
-      "tags": ["Lua", "Neovim"],
-      "url": "https://github.com/dharaneesh-sys"
-    },
-    {
-      "name": "Linux Rice Scripts",
-      "context": "Automation",
-      "description": "Collection of shell scripts and dotfiles for automating Linux desktop setup and theming.",
-      "tags": ["Bash", "Linux"],
-      "url": "https://github.com/dharaneesh-sys"
-    },
-    {
-      "name": "Portfolio v2",
-      "context": "Previous iteration",
-      "description": "The predecessor to this site — built with React and Three.js featuring a 3D floating geometry background.",
-      "tags": ["React", "Three.js"],
-      "url": "https://github.com/dharaneesh-sys"
+      "name": "My-config",
+      "context": "Configuration",
+      "description": "Personal configuration files.",
+      "tags": ["QML"],
+      "url": "https://github.com/dharaneesh-sys/My-config"
     }
   ],
   "skills": [
