@@ -396,28 +396,6 @@ p { color: var(--text-secondary); line-height: 1.7; }
   line-height: 1;
   opacity: 0.6;
 }
-.chalkboard .resume-btn {
-  background: rgba(232, 230, 227, 0.06);
-  color: var(--chalk-muted);
-  border-color: rgba(232, 230, 227, 0.12);
-  box-shadow: 0 1px 2px rgba(0,0,0,0.2);
-}
-.chalkboard .resume-btn:hover {
-  background: rgba(232, 230, 227, 0.1);
-  border-color: rgba(232, 230, 227, 0.2);
-  color: var(--chalk-text);
-}
-.chalkboard .resume-btn-outline {
-  background: transparent;
-  color: var(--chalk-muted);
-  border-color: rgba(232, 230, 227, 0.08);
-  box-shadow: none;
-}
-.chalkboard .resume-btn-outline:hover {
-  background: rgba(232, 230, 227, 0.05);
-  border-color: rgba(232, 230, 227, 0.15);
-  color: var(--chalk-text);
-}
 
 .airdrop-trigger {
   display: inline-flex;
@@ -1167,40 +1145,6 @@ p { color: var(--text-secondary); line-height: 1.7; }
 }
 .footer-music:hover { opacity: 1; color: var(--accent); }
 
-/* --------------------------------------------------------------------------
-   Chalkboard hero vars
-   -------------------------------------------------------------------------- */
-.chalkboard {
-  --chalk-bg: #141416;
-  --chalk-text: #e8e6e3;
-  --chalk-muted: rgba(232, 230, 227, 0.5);
-  --chalk-dim: rgba(232, 230, 227, 0.25);
-  --chalk-accent: #a5b4fc;
-  --chalk-green: #4ade80;
-  --chalk-border: rgba(232, 230, 227, 0.08);
-  background: var(--chalk-bg);
-  color: var(--chalk-text);
-  position: relative;
-  overflow: hidden;
-}
-
-.chalkboard .hero-music {
-  border-color: var(--chalk-border);
-  color: var(--chalk-muted);
-}
-.chalkboard .hero-music:hover { border-color: rgba(165, 180, 252, 0.3); }
-
-.chalkboard .hero-headline { color: var(--chalk-text); }
-.chalkboard .hero-letter { color: var(--chalk-text); }
-.chalkboard .hero-letter.accent { color: var(--chalk-accent); }
-.chalkboard .hero-subtitle { color: var(--chalk-accent); opacity: 0.7; }
-.chalkboard .hero-tagline { color: var(--chalk-muted); }
-.chalkboard .hero-tagline .accent-word { color: var(--chalk-accent); }
-.chalkboard .hero-meta { color: var(--chalk-dim); }
-.chalkboard .airdrop-trigger { color: var(--chalk-dim); }
-.chalkboard .airdrop-trigger:hover { background: rgba(165, 180, 252, 0.1); color: var(--chalk-accent); }
-.chalkboard .hero-scroll { color: var(--chalk-dim); }
-
 /* Chalk-drawn decorative icons repeating down edges */
 .chalk-border-icons {
   position: absolute;
@@ -1215,7 +1159,6 @@ p { color: var(--text-secondary); line-height: 1.7; }
   display: flex;
   flex-direction: column;
   align-items: center;
-  color: var(--chalk-text);
   user-select: none;
   font-family: var(--font-mono);
 }
@@ -1279,14 +1222,10 @@ p { color: var(--text-secondary); line-height: 1.7; }
 .terminal-deco-line {
   white-space: nowrap;
 }
-.terminal-deco-line .prompt { color: var(--chalk-green); }
-.terminal-deco-line .cmd { color: var(--chalk-text); opacity: 0.8; }
-.terminal-deco-line .output { color: var(--chalk-muted); }
 .terminal-deco-cursor {
   display: inline-block;
   width: 6px;
   height: 12px;
-  background: var(--chalk-text);
   opacity: 0.4;
   animation: blink 1s step-end infinite;
   vertical-align: text-bottom;
@@ -1341,7 +1280,6 @@ p { color: var(--text-secondary); line-height: 1.7; }
   font-family: var(--font-mono);
   font-size: 10px;
   font-weight: 600;
-  color: var(--chalk-text);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -1350,14 +1288,13 @@ p { color: var(--text-secondary); line-height: 1.7; }
 .music-player-card .track-artist {
   font-family: var(--font-mono);
   font-size: 9px;
-  color: var(--chalk-muted);
   margin-top: 1px;
 }
 
 .music-player-card .track-time {
   font-family: var(--font-mono);
   font-size: 8px;
-  color: var(--chalk-dim);
+  color: #5B6470;
   margin-top: 6px;
   display: flex;
   align-items: center;
@@ -1375,7 +1312,6 @@ p { color: var(--text-secondary); line-height: 1.7; }
 .music-player-card .progress-fill {
   width: 40%;
   height: 100%;
-  background: var(--chalk-accent);
   border-radius: 2px;
 }
 
@@ -1445,7 +1381,7 @@ p { color: var(--text-secondary); line-height: 1.7; }
 .folder-deco-label {
   font-family: var(--font-mono);
   font-size: 7px;
-  color: var(--chalk-dim);
+  color: #5B6470;
   margin-top: 4px;
   text-align: center;
   white-space: nowrap;
@@ -1676,7 +1612,7 @@ p { color: var(--text-secondary); line-height: 1.7; }
   font-family: var(--font-mono);
   font-size: 10px;
   font-weight: 600;
-  color: var(--chalk-text);
+  color: #1C1916;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -1685,7 +1621,7 @@ p { color: var(--text-secondary); line-height: 1.7; }
 .vinyl-track-artist {
   font-family: var(--font-mono);
   font-size: 9px;
-  color: var(--chalk-muted);
+  color: #6B7280;
   margin-bottom: 8px;
 }
 .vinyl-progress-row {
@@ -1696,7 +1632,7 @@ p { color: var(--text-secondary); line-height: 1.7; }
 .vinyl-time {
   font-family: var(--font-mono);
   font-size: 8px;
-  color: var(--chalk-dim);
+  color: #6B7280;
   white-space: nowrap;
 }
 .vinyl-progress-bar {
@@ -1709,7 +1645,7 @@ p { color: var(--text-secondary); line-height: 1.7; }
 }
 .vinyl-progress-fill {
   height: 100%;
-  background: var(--chalk-accent);
+  background: #6366F1;
   border-radius: 2px;
   transition: width 0.1s linear;
 }
@@ -1719,14 +1655,14 @@ p { color: var(--text-secondary); line-height: 1.7; }
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--chalk-accent);
+  background: #6366F1;
   transform: translate(-50%, -50%);
-  box-shadow: 0 0 4px var(--chalk-accent);
+  box-shadow: 0 0 4px #6366F1;
   transition: left 0.1s linear;
 }
 .vinyl-play-btn {
   font-size: 12px;
-  color: var(--chalk-muted);
+  color: #6B7280;
   line-height: 1;
   margin-top: 2px;
   flex-shrink: 0;
@@ -1859,7 +1795,6 @@ p { color: var(--text-secondary); line-height: 1.7; }
 .git-log-title {
   font-family: var(--font-mono);
   font-size: 9px;
-  color: var(--chalk-muted);
   margin-left: 4px;
 }
 .git-log-body {
@@ -1877,8 +1812,8 @@ p { color: var(--text-secondary); line-height: 1.7; }
   line-height: 1.4;
 }
 .git-log-hash { color: #f59e0b; flex-shrink: 0; opacity: 0.8; }
-.git-log-msg { color: var(--chalk-text); flex: 1; opacity: 0.75; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.git-log-time { color: var(--chalk-dim); flex-shrink: 0; font-size: 8px; }
+.git-log-msg { flex: 1; opacity: 0.75; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.git-log-time { color: #9CA3AF; flex-shrink: 0; font-size: 8px; }
 
 /* ==========================================================================
    NEOFETCH CARD
@@ -1917,7 +1852,7 @@ p { color: var(--text-secondary); line-height: 1.7; }
   flex-shrink: 0;
   min-width: 38px;
 }
-.nf-val { color: var(--chalk-muted); white-space: nowrap; }
+.nf-val { white-space: nowrap; }
 
 /* ==========================================================================
    BY THE NUMBERS
@@ -2035,14 +1970,6 @@ p { color: var(--text-secondary); line-height: 1.7; }
 .project-card:hover .project-card-tag {
   background: color-mix(in srgb, var(--tag-color, var(--accent)) 15%, transparent);
   color: var(--tag-color, var(--accent));
-}
-
-/* ==========================================================================
-   CHALK DOODLES — force white-chalk color on chalkboard
-   ========================================================================== */
-.chalkboard .chalk-doodle {
-  color: rgba(232, 230, 227, 0.55);
-  opacity: 1;
 }
 
 /* ==========================================================================
