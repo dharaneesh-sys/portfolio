@@ -714,60 +714,6 @@ p { color: var(--text-secondary); line-height: 1.7; }
 }
 
 /* --------------------------------------------------------------------------
-   5. VIDEO PLAYER
-   -------------------------------------------------------------------------- */
-.video-player {
-  width: 100%;
-  border: 1px solid var(--border);
-  border-radius: var(--border-radius);
-  overflow: hidden;
-  background: #000;
-  aspect-ratio: 16 / 9;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  cursor: pointer;
-}
-
-.video-placeholder {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
-  color: rgba(255,255,255,0.6);
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-}
-
-.video-play-btn {
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  background: rgba(255,255,255,0.15);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.5rem;
-  transition: background 0.3s ease, transform 0.3s ease;
-}
-
-.video-player:hover .video-play-btn {
-  background: rgba(255,255,255,0.25);
-  transform: scale(1.05);
-}
-
-.video-time {
-  position: absolute;
-  bottom: 1rem;
-  left: 1rem;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  color: rgba(255,255,255,0.5);
-  pointer-events: none;
-}
-
-/* --------------------------------------------------------------------------
    6. CURRENTLY COOKING
    -------------------------------------------------------------------------- */
 .currently-card {
@@ -1195,11 +1141,6 @@ p { color: var(--text-secondary); line-height: 1.7; }
   color: var(--text-secondary);
   font-style: normal;
 }
-
-/* --------------------------------------------------------------------------
-   13. MOBILE NOTE
-   -------------------------------------------------------------------------- */
-.mobile-note { display: none; }
 
 /* --------------------------------------------------------------------------
    14. FOOTER
@@ -1979,93 +1920,6 @@ p { color: var(--text-secondary); line-height: 1.7; }
 .nf-val { color: var(--chalk-muted); white-space: nowrap; }
 
 /* ==========================================================================
-   DRAWING TOOLBAR (right edge of hero)
-   ========================================================================== */
-.drawing-toolbar {
-  position: absolute;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 3;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 2px;
-  padding: 10px 4px;
-  background: rgba(232, 230, 227, 0.04);
-  border-left: 1px solid rgba(232, 230, 227, 0.07);
-  border-radius: 8px 0 0 8px;
-  pointer-events: auto;
-}
-
-.drawing-tool {
-  width: 30px;
-  height: 30px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-mono);
-  font-size: 11px;
-  color: rgba(232, 230, 227, 0.25);
-  border-radius: 6px;
-  cursor: default;
-  transition: color 0.2s ease, background 0.2s ease;
-  user-select: none;
-  border: none;
-  background: none;
-  position: relative;
-  letter-spacing: -0.05em;
-}
-
-.drawing-tool:hover {
-  color: rgba(165, 180, 252, 0.8);
-  background: rgba(165, 180, 252, 0.08);
-}
-
-/* ==========================================================================
-   STAT COUNTER
-   ========================================================================== */
-.stat-counter {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.25rem;
-}
-
-.stat-counter-value {
-  font-size: clamp(2.5rem, 6vw, 4rem);
-  font-weight: 700;
-  letter-spacing: -0.04em;
-  color: var(--text);
-  line-height: 1;
-  font-feature-settings: 'tnum';
-  font-variant-numeric: tabular-nums;
-}
-
-.stat-counter-prefix {
-  color: var(--accent);
-  font-size: 0.7em;
-}
-.stat-counter-suffix {
-  color: var(--accent);
-  font-size: 0.6em;
-  margin-left: 2px;
-}
-
-.stat-counter-label {
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--text);
-  margin-top: 0.1rem;
-}
-
-.stat-counter-sublabel {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--text-muted);
-}
-
-/* ==========================================================================
    BY THE NUMBERS
    ========================================================================== */
 .by-the-numbers {
@@ -2209,7 +2063,6 @@ p { color: var(--text-secondary); line-height: 1.7; }
   .chalk-border-icons { display: none; }
   .collage-item { display: none; }
   .code-bracket { display: none; }
-  .drawing-toolbar { display: none; }
   .about-grid, .skills-grid { grid-template-columns: 1fr; gap: 2rem; }
   .other-work-grid { grid-template-columns: 1fr; }
   .connect-links { flex-direction: column; }
@@ -2233,7 +2086,6 @@ p { color: var(--text-secondary); line-height: 1.7; }
   .torn-note { padding: 1.25rem; }
   .torn-notes-stack { padding: 0.5rem 0; }
   .stat-grid { grid-template-columns: 1fr; }
-  .stat-counter-value { font-size: 2.5rem; }
 }
 
 /* ==========================================================================
