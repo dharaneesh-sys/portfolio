@@ -97,8 +97,8 @@ function FilmCanister() {
       <div className="film-top-cap" />
       <div className="film-body-wrap">
         <div className="film-label-block">
-          <span className="film-brand">KODAK</span>
-          <span className="film-model">Portra 400</span>
+          <span className="film-brand">FILM</span>
+          <span className="film-model">400 ISO</span>
         </div>
       </div>
       <div className="film-bottom-cap" />
