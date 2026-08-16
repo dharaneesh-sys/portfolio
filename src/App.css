@@ -478,13 +478,13 @@ p { color: var(--text-secondary); line-height: 1.7; }
 
 .beliefs-sticky {
   position: relative;
-  /* height set inline via JS: beliefs.length * 100vh */
+  /* height set inline via JS: beliefs.length * viewport height */
 }
 
 .beliefs-pinned {
   position: sticky;
   top: 0;
-  height: 100vh;
+  height: 100dvh;
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -2574,6 +2574,7 @@ p { color: var(--text-secondary); line-height: 1.7; }
 .annot-group:last-child { border-bottom: none; }
 .annot-btn {
   width: 32px; height: 26px;
+  min-width: 44px; min-height: 44px;
   display: flex; align-items: center; justify-content: center;
   font-size: 11px;
   color: #7B7570;
@@ -2602,6 +2603,7 @@ p { color: var(--text-secondary); line-height: 1.7; }
 }
 .canvas-icon-circle {
   width: 42px; height: 42px;
+  min-width: 44px; min-height: 44px;
   border-radius: 50%;
   border: 1.5px solid rgba(0,0,0,0.11);
   background: rgba(255,255,255,0.82);
@@ -5529,7 +5531,7 @@ body { overflow-x: hidden; }
 @media (max-width: 768px) {
   :root { --section-gap: 4rem; }
   .page { padding: 0 1.25rem; }
-  .scroll-stepper { display: none; }
+  .scroll-stepper { display: none !important; }
   .hero { min-height: 85vh; padding: 4rem 0 3rem; }
   .canvas-left-zone, .canvas-right-zone { display: none; }
   .annot-toolbar, .canvas-bottom-row { display: none; }
@@ -5545,6 +5547,7 @@ body { overflow-x: hidden; }
   .philosophy-section { padding: 3rem 0; }
   .philosophy-ruled-lines, .philosophy-cursor { display: none; }
   .section-label { margin-bottom: 1.25rem; }
+  .resume-btn, .about-cta { min-height: 44px; }
 }
 @media (max-width: 480px) {
   .page { padding: 0 1rem; }
