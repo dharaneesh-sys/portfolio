@@ -6,7 +6,7 @@ const ITEMS = [
     num: '01', emoji: '🌆',
     title: 'Impactful work',
     desc: portfolioData.whatILookFor[0].description,
-    accent: '#059669', tag: 'purpose-driven',
+    accent: '#047857', tag: 'purpose-driven',
   },
   {
     num: '02', emoji: '🧠',
@@ -18,7 +18,7 @@ const ITEMS = [
     num: '03', emoji: '🤝',
     title: 'Great people to build with',
     desc: portfolioData.whatILookFor[2].description,
-    accent: '#0284C7', tag: 'team-first',
+    accent: '#0369A1', tag: 'team-first',
   },
 ]
 

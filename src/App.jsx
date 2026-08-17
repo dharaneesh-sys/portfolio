@@ -1,15 +1,18 @@
-import { useEffect, useRef } from 'react'
+import { lazy, Suspense, useEffect, useRef } from 'react'
 import Hero from './components/Hero'
-import BeliefCarousel from './components/BeliefCarousel'
-import Currently from './components/Currently'
-import ByTheNumbers from './components/ByTheNumbers'
-import Projects from './components/Projects'
-import Philosophy from './components/Philosophy'
-import About from './components/About'
-import WhatILookFor from './components/WhatILookFor'
-import Connect from './components/Connect'
 import ScrollStepper from './components/ScrollStepper'
 import CustomCursor from './components/CustomCursor'
+
+/* Below-fold sections are code-split so the initial render only mounts the
+   hero — faster first paint / less main-thread work on slow devices. */
+const BeliefCarousel = lazy(() => import('./components/BeliefCarousel'))
+const Currently = lazy(() => import('./components/Currently'))
+const ByTheNumbers = lazy(() => import('./components/ByTheNumbers'))
+const Projects = lazy(() => import('./components/Projects'))
+const Philosophy = lazy(() => import('./components/Philosophy'))
+const About = lazy(() => import('./components/About'))
+const WhatILookFor = lazy(() => import('./components/WhatILookFor'))
+const Connect = lazy(() => import('./components/Connect'))
 
 /* ── Scroll-progress bar at the very top ── */
 function ScrollProgress() {
@@ -54,26 +57,28 @@ export default function App() {
       <CustomCursor />
       <ScrollProgress />
 
-      <div className="page" id="main-content">
+      <main className="page" id="main-content">
         <ScrollStepper />
         <Hero />
-        <hr className="section-sep" />
-        <BeliefCarousel />
-        <hr className="section-sep" />
-        <Currently />
-        <hr className="section-sep" />
-        <ByTheNumbers />
-        <hr className="section-sep" />
-        <Projects />
-        <hr className="section-sep" />
-        <Philosophy />
-        <hr className="section-sep" />
-        <About />
-        <hr className="section-sep" />
-        <WhatILookFor />
-        <hr className="section-sep" />
-        <Connect />
-      </div>
+        <Suspense fallback={null}>
+          <hr className="section-sep" />
+          <BeliefCarousel />
+          <hr className="section-sep" />
+          <Currently />
+          <hr className="section-sep" />
+          <ByTheNumbers />
+          <hr className="section-sep" />
+          <Projects />
+          <hr className="section-sep" />
+          <Philosophy />
+          <hr className="section-sep" />
+          <About />
+          <hr className="section-sep" />
+          <WhatILookFor />
+          <hr className="section-sep" />
+          <Connect />
+        </Suspense>
+      </main>
     </>
   )
 }

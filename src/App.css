@@ -17,8 +17,8 @@
   --bg-card: #ffffff;
   --text: #1a1a1a;
   --text-secondary: #666666;
-  --text-muted: #767676;
-  --accent: #6366f1;
+  --text-muted: #5a5a5a;
+  --accent: #4f46e5;
   --accent-light: #a5b4fc;
   --accent-subtle: rgba(99, 102, 241, 0.08);
   --border: #e8e8e8;
@@ -594,6 +594,15 @@ p { color: var(--text-secondary); line-height: 1.7; }
   transition: all 0.3s ease;
   cursor: pointer;
   pointer-events: auto;
+  position: relative;
+}
+
+/* 24px hit area (WCAG 2.2 target size) around the 8px visual dot */
+.stepper-dot::before {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
 }
 
 .stepper-dot.active {
@@ -1139,7 +1148,6 @@ p { color: var(--text-secondary); line-height: 1.7; }
   font-size: 0.68rem;
   color: var(--text-muted);
   margin-top: 0.5rem;
-  opacity: 0.5;
   cursor: pointer;
   transition: opacity var(--transition);
 }
@@ -2114,7 +2122,14 @@ p { color: var(--text-secondary); line-height: 1.7; }
   margin: 0 0 1.4rem;
   letter-spacing: 0.01em;
   text-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  position: relative;
+  display: inline-block;
 }
+
+/* Scramble overlay: hidden sizer holds the final text width so the reveal
+   never shifts layout; the animated text paints on top of it. */
+.canvas-name-sizer { visibility: hidden; display: block; }
+.canvas-name-text { position: absolute; inset: 0; }
 
 /* ── Role / subtitle hierarchy ── */
 .canvas-role {
@@ -3157,7 +3172,7 @@ body { overflow-x: hidden; }
    ========================================================================== */
 .canvas-left-zone   { animation: heroZoneIn 0.9s cubic-bezier(0.22,1,0.36,1) 0.05s both; }
 .canvas-right-zone  { animation: heroZoneIn 0.9s cubic-bezier(0.22,1,0.36,1) 0.18s both; }
-.canvas-center-content { animation: heroZoneIn 1s cubic-bezier(0.22,1,0.36,1) 0.38s both; }
+.canvas-center-content { animation: heroZoneIn 0.6s cubic-bezier(0.22,1,0.36,1) 0.1s both; }
 .open-book { animation: bookFall 1s cubic-bezier(0.22,1,0.36,1) 0.0s both; }
 .canvas-bottom-row  { animation: heroZoneIn 0.8s ease 0.65s both; }
 .annot-toolbar      { animation: heroZoneIn 0.8s ease 0.8s  both; }
@@ -3739,6 +3754,14 @@ body { overflow-x: hidden; }
   position: relative !important;
   transition: background 0.25s ease, transform 0.25s ease !important;
   display: block !important;
+}
+
+/* 24px hit area (WCAG 2.2 target size) around the 6px visual dot */
+.stepper-dot::before {
+  content: '';
+  position: absolute;
+  inset: -9px;
+  border-radius: 50%;
 }
 .stepper-dot.active {
   background: var(--text) !important;
