@@ -49,6 +49,25 @@ const SHOTS = {
     { src: '/screenshots/20260712_083621.png',  angle:  5,  x: 40, y: 28, w: 270, z: 3 },
     { src: '/screenshots/20260712_083629.png',  angle: -2,  x: 20, y: 58, w: 250, z: 4 },
   ],
+  'ClutchD': [
+    { src: '/screenshots/clutchd.png', angle: -4, x: 4, y: 6, w: 330, z: 2 },
+  ],
+  'Lumina Webworks': [
+    { src: '/screenshots/lumina-webworks.png',   angle: -4, x: 2,  y: 4,  w: 330, z: 2 },
+    { src: '/screenshots/lumina-webworks-2.png', angle:  5, x: 38, y: 42, w: 280, z: 3 },
+  ],
+  'SecureMailScope': [
+    { src: '/screenshots/securemailscope.png', angle: -3, x: 4, y: 6, w: 330, z: 2 },
+  ],
+  'Email Agent': [
+    { src: '/screenshots/email-agent.png', angle: -3, x: 4, y: 6, w: 330, z: 2 },
+  ],
+  'oh-my-openagent-v2': [
+    { src: '/screenshots/ohmyopenagent.png', angle: -2, x: 18, y: 2, w: 290, z: 2 },
+  ],
+  'KavachFuzz Lite': [
+    { src: '/screenshots/kavachfuzz.png', angle: -4, x: 4, y: 6, w: 330, z: 2 },
+  ],
 }
 
 /* ── CSS floating mockup for projects with no screenshots ── */
