@@ -12,7 +12,6 @@ const ICON_CFG = {
   'KavachFuzz Lite':          { bg: '#713F12', color: '#FCD34D', char: 'K' },
   'jarvis-site':              { bg: '#164E63', color: '#67E8F9', char: 'J' },
   'AI Medical Diagnosis Site': { bg: '#134E4A', color: '#5EEAD4', char: '+' },
-  'Birthday Website':         { bg: '#9D174D', color: '#FBCFE8', char: '🎂' },
   'ClutchD Landing':          { bg: '#431407', color: '#FDBA74', char: 'C' },
   'TN Monsoon Dashboard':     { bg: '#075985', color: '#BAE6FD', char: '🌧' },
   'CityCare':                 { bg: '#065F46', color: '#6EE7B7', char: '🌆' },

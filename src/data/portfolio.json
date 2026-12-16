@@ -126,13 +126,6 @@
       "url": "https://github.com/dharaneesh-sys/ai-medical-diagnosis-site"
     },
     {
-      "name": "Birthday Website",
-      "context": "Interactive website",
-      "description": "Interactive birthday website built with React and TypeScript.",
-      "tags": ["React", "TypeScript"],
-      "url": "https://github.com/dharaneesh-sys/birthday-website"
-    },
-    {
       "name": "ClutchD Landing",
       "context": "Landing page",
       "description": "Landing page for the ClutchD automotive-care platform.",
