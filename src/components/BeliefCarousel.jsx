@@ -84,7 +84,7 @@ export default function BeliefCarousel() {
       <div
         className="beliefs-sticky"
         ref={stickyZoneRef}
-        style={{ height: `${beliefs.length * 100}vh` }}
+        style={{ height: `${beliefs.length * 100}dvh` }}
       >
         <div className="beliefs-pinned">
           {/* Counter */}

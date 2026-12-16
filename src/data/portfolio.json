@@ -7,14 +7,14 @@
   "location": "Tamil Nadu, India • GMT +5:30",
   "tagline": "Code should feel natural.",
   "taglineAccent": "feel",
-  "bio": "I'm a developer on a mission to turn ideas into reality through code. From building full-stack web apps with Next.js to crafting beautiful Linux desktops with Hyprland, I thrive on learning new technologies and solving real problems. Every mistake is a stepping stone to mastery, and every line of code is a chance to build something that matters.",
+  "bio": "I'm a developer on a mission to turn ideas into reality through code. From full-stack web apps — FastAPI and PostGIS on the backend, Next.js and TypeScript on the frontend — to Python security tooling and crafting beautiful Linux desktops with Hyprland, I thrive on learning new technologies and solving real problems. Every mistake is a stepping stone to mastery, and every line of code is a chance to build something that matters.",
   "philosophy": "Everything you do, do it with care.",
   "githubUsername": "dharaneesh-sys",
   "currently": {
-    "title": "The Little Things",
-    "description": "A fun little app that helps developers self-introspect about their workflow with guided prompts & personal AI insights. Built with React Native + Python backend.",
+    "title": "Building & fuzzing",
+    "description": "Building full-stack apps with FastAPI, Next.js and TypeScript — and Python security tooling like SecureMailScope and KavachFuzz Lite.",
     "status": "⚡ In progress",
-    "note": "Stay tuned for the TestFlight release."
+    "note": "Always building something new."
   },
   "beliefs": [
     {
@@ -64,37 +64,109 @@
     {
       "name": "ClutchD",
       "context": "On-demand mechanic platform",
-      "description": "On-demand mechanic platform frontend built with Next.js.",
-      "tags": ["Next.js", "JavaScript"],
-      "url": "https://github.com/dharaneesh-sys/ClutchD",
+      "description": "Full-stack on-demand mechanic platform — FastAPI + PostGIS backend with a Next.js frontend.",
+      "tags": ["FastAPI", "PostgreSQL", "PostGIS", "Next.js"],
+      "url": "https://github.com/dharaneesh-sys/ClutchD-Backend",
       "type": "featured"
+    },
+    {
+      "name": "Lumina Webworks",
+      "context": "Two-person studio site",
+      "description": "Site for Lumina Webworks, a two-person studio building websites and native apps for Indian founders.",
+      "tags": ["Next.js", "TypeScript", "Tailwind CSS"],
+      "url": "https://github.com/dharaneesh-sys/lumina-webworks",
+      "type": "featured"
+    },
+    {
+      "name": "SecureMailScope",
+      "context": "Email transport security",
+      "description": "Evidence-based email transport security analyser for authorised PCAPs.",
+      "tags": ["Python"],
+      "url": "https://github.com/dharaneesh-sys/SecureMailScope",
+      "type": "featured"
+    },
+    {
+      "name": "Email Agent",
+      "context": "Gmail AI agent",
+      "description": "Gmail AI agent with importance scoring, summaries, and smart replies.",
+      "tags": ["TypeScript", "Bun", "Hono"],
+      "url": "https://github.com/dharaneesh-sys/email-agent",
+      "type": "featured"
+    },
+    {
+      "name": "oh-my-openagent-v2",
+      "context": "OpenCode plugin",
+      "description": "V2-native reimplementation of the oh-my-openagent plugin for OpenCode.",
+      "tags": ["TypeScript"],
+      "url": "https://github.com/dharaneesh-sys/oh-my-openagent-v2",
+      "type": "featured"
+    },
+    {
+      "name": "KavachFuzz Lite",
+      "context": "Python fuzzer",
+      "description": "Coverage-guided fuzzer for Python-native parsers, built on Atheris with triage and a live dashboard.",
+      "tags": ["Python"],
+      "url": "https://github.com/dharaneesh-sys/kavachfuzz-lite",
+      "type": "featured"
+    }
+  ],
+  "otherWork": [
+    {
+      "name": "jarvis-site",
+      "context": "JARVIS site",
+      "description": "Static site for JARVIS, a local-first Linux assistant.",
+      "tags": ["HTML"],
+      "url": "https://github.com/dharaneesh-sys/jarvis-site"
+    },
+    {
+      "name": "AI Medical Diagnosis Site",
+      "context": "Interactive report site",
+      "description": "Interactive discrete-mathematics site presenting an AI-based medical diagnosis report with live demos.",
+      "tags": ["React", "TypeScript", "Vite"],
+      "url": "https://github.com/dharaneesh-sys/ai-medical-diagnosis-site"
+    },
+    {
+      "name": "Birthday Website",
+      "context": "Interactive website",
+      "description": "Interactive birthday website built with React and TypeScript.",
+      "tags": ["React", "TypeScript"],
+      "url": "https://github.com/dharaneesh-sys/birthday-website"
+    },
+    {
+      "name": "ClutchD Landing",
+      "context": "Landing page",
+      "description": "Landing page for the ClutchD automotive-care platform.",
+      "tags": ["React", "Vite", "JavaScript"],
+      "url": "https://github.com/dharaneesh-sys/clutchd-landing"
+    },
+    {
+      "name": "TN Monsoon Dashboard",
+      "context": "Weather dashboard",
+      "description": "Real-time weather, reservoir levels, news, and alerts for Tamil Nadu monsoon tracking.",
+      "tags": ["JavaScript"],
+      "url": "https://github.com/dharaneesh-sys/tn-monsoon-dashboard"
     },
     {
       "name": "CityCare",
       "context": "Civic complaint system",
       "description": "CityCare – Department Wise Civic Complaint System built with Flask.",
       "tags": ["Python", "Flask"],
-      "url": "https://github.com/dharaneesh-sys/citycare",
-      "type": "featured"
+      "url": "https://github.com/dharaneesh-sys/citycare"
     },
     {
       "name": "Maths Problem Solver",
       "context": "Numerical methods",
       "description": "A website for solving Runge-Kutta 4th order problems, Newton's divided difference problems, and the Power method.",
       "tags": ["JavaScript"],
-      "url": "https://github.com/dharaneesh-sys/Maths-problem-solver",
-      "type": "featured"
+      "url": "https://github.com/dharaneesh-sys/Maths-problem-solver"
     },
     {
       "name": "Hyprland Dots",
       "context": "Desktop configuration",
       "description": "My Hyprland configuration and dotfiles.",
       "tags": ["Linux", "Hyprland"],
-      "url": "https://github.com/dharaneesh-sys/hyprland-dots",
-      "type": "featured"
-    }
-  ],
-  "otherWork": [
+      "url": "https://github.com/dharaneesh-sys/hyprland-dots"
+    },
     {
       "name": "My-config",
       "context": "Configuration",
@@ -106,7 +178,8 @@
   "skills": [
     { "category": "Languages", "items": ["Python", "JavaScript", "TypeScript", "C", "C++", "HTML/CSS"] },
     { "category": "Frontend", "items": ["React", "Next.js", "Tailwind CSS"] },
-    { "category": "Backend", "items": ["Node.js", "Flask", "PostgreSQL", "REST APIs"] },
+    { "category": "Backend", "items": ["FastAPI", "Flask", "PostgreSQL", "PostGIS", "Celery", "Redis", "Bun", "Hono", "Node.js", "REST APIs"] },
+    { "category": "Security", "items": ["PCAP analysis", "Fuzzing"] },
     { "category": "Tools", "items": ["Git", "Docker", "Neovim", "Linux", "Hyprland"] }
   ],
   "social": {

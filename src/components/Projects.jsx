@@ -4,13 +4,24 @@ import { RubberDuck } from './SideDecorations'
 
 /* ── Project icon config ── */
 const ICON_CFG = {
-  'ClutchD':              { bg: '#0F0F0F', color: '#fff', char: 'C' },
-  'CityCare':             { bg: '#065F46', color: '#6EE7B7', char: '🌆' },
-  'Maths Problem Solver': { bg: '#3730A3', color: '#A5B4FC', char: '∑' },
-  'Hyprland Dots':        { bg: '#1A1A2E', color: '#7C3AED', char: 'H' },
-  'Neovim Config':        { bg: '#22543D', color: '#68D391', char: 'N' },
-  'Linux Rice Scripts':   { bg: '#7C2D12', color: '#FCA5A5', char: '🐧' },
-  'Portfolio v2':         { bg: '#1E1B4B', color: '#C4B5FD', char: '◈' },
+  'ClutchD':                  { bg: '#0F0F0F', color: '#fff', char: 'C' },
+  'Lumina Webworks':          { bg: '#312E81', color: '#FDE68A', char: 'L' },
+  'SecureMailScope':          { bg: '#7F1D1D', color: '#FCA5A5', char: '✉' },
+  'Email Agent':              { bg: '#0C4A6E', color: '#7DD3FC', char: 'E' },
+  'oh-my-openagent-v2':       { bg: '#111827', color: '#F9A8D4', char: '◎' },
+  'KavachFuzz Lite':          { bg: '#713F12', color: '#FCD34D', char: 'K' },
+  'jarvis-site':              { bg: '#164E63', color: '#67E8F9', char: 'J' },
+  'AI Medical Diagnosis Site': { bg: '#134E4A', color: '#5EEAD4', char: '+' },
+  'Birthday Website':         { bg: '#9D174D', color: '#FBCFE8', char: '🎂' },
+  'ClutchD Landing':          { bg: '#431407', color: '#FDBA74', char: 'C' },
+  'TN Monsoon Dashboard':     { bg: '#075985', color: '#BAE6FD', char: '🌧' },
+  'CityCare':                 { bg: '#065F46', color: '#6EE7B7', char: '🌆' },
+  'Maths Problem Solver':     { bg: '#3730A3', color: '#A5B4FC', char: '∑' },
+  'Hyprland Dots':            { bg: '#1A1A2E', color: '#7C3AED', char: 'H' },
+  'My-config':                { bg: '#374151', color: '#D1D5DB', char: '⚙' },
+  'Neovim Config':            { bg: '#22543D', color: '#68D391', char: 'N' },
+  'Linux Rice Scripts':       { bg: '#7C2D12', color: '#FCA5A5', char: '🐧' },
+  'Portfolio v2':             { bg: '#1E1B4B', color: '#C4B5FD', char: '◈' },
 }
 
 /* ── Screenshot config per project ── */
