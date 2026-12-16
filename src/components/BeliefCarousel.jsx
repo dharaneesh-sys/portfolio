@@ -47,7 +47,7 @@ export default function BeliefCarousel() {
       const progress        = Math.min(scrolled / totalScrollable, 1)
 
       // Slide the track so all cards pan through
-      const maxSlide   = track.scrollWidth - window.innerWidth + 80
+      const maxSlide   = track.scrollWidth - window.innerWidth
       const translateX = -(progress * maxSlide)
       track.style.transform = `translateX(${Math.min(0, translateX)}px)`
 
@@ -89,13 +89,24 @@ export default function BeliefCarousel() {
         <div className="beliefs-pinned">
           {/* Counter */}
           <div className="beliefs-progress">
-            <span className="beliefs-progress-current">
-              {String(activeIndex + 1).padStart(2, '0')}
-            </span>
-            <span className="beliefs-progress-sep"> / </span>
-            <span className="beliefs-progress-total">
-              {String(beliefs.length).padStart(2, '0')}
-            </span>
+            <div className="beliefs-progress-count">
+              <span className="beliefs-progress-current">
+                {String(activeIndex + 1).padStart(2, '0')}
+              </span>
+              <span className="beliefs-progress-sep"> / </span>
+              <span className="beliefs-progress-total">
+                {String(beliefs.length).padStart(2, '0')}
+              </span>
+            </div>
+            <div className="beliefs-progress-segments" aria-hidden="true">
+              {beliefs.map((belief, i) => (
+                <span
+                  key={i}
+                  className={`beliefs-progress-seg${i === activeIndex ? ' beliefs-progress-seg-active' : ''}`}
+                  style={{ background: belief.accent }}
+                />
+              ))}
+            </div>
           </div>
 
           {/* Horizontal card track */}

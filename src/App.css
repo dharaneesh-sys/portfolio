@@ -479,6 +479,13 @@ p { color: var(--text-secondary); line-height: 1.7; }
 .beliefs-sticky {
   position: relative;
   /* height set inline via JS: beliefs.length * viewport height */
+  /* Full-bleed breakout from the 720px .page column so the track's
+     viewport-based centering math actually centers on the viewport.
+     svw excludes classic scrollbar width, avoiding horizontal overflow. */
+  width: 100vw;
+  width: 100svw;
+  margin-left: calc(50% - 50vw);
+  margin-left: calc(50% - 50svw);
 }
 
 .beliefs-pinned {
@@ -493,20 +500,34 @@ p { color: var(--text-secondary); line-height: 1.7; }
 .beliefs-progress {
   position: absolute;
   top: 2rem;
-  left: 2.5rem;
+  /* Align to the .page content column now that the pinned zone is full-bleed */
+  left: max(1.25rem, calc((100vw - var(--max-width)) / 2 + 2rem));
   font-family: var(--font-mono);
   font-size: 0.8rem;
   color: var(--text-muted);
   z-index: 5;
   letter-spacing: 0.06em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
 }
 .beliefs-progress-current { color: var(--accent); font-size: 1.1rem; font-weight: 600; }
 .beliefs-progress-sep { opacity: 0.3; margin: 0 0.15rem; }
+.beliefs-progress-segments { display: flex; gap: 0.4rem; }
+.beliefs-progress-seg {
+  width: 26px;
+  height: 4px;
+  border-radius: 999px;
+  opacity: 0.28;
+  transition: opacity 0.3s ease;
+}
+.beliefs-progress-seg-active { opacity: 1; }
 
 .beliefs-track {
   display: flex;
   gap: 3rem;
   padding: 0 calc((100vw - min(600px, 80vw)) / 2);
+  padding: 0 calc((100svw - min(600px, 80svw)) / 2);
   will-change: transform;
   transition: transform 0.05s linear;
   flex-shrink: 0;
